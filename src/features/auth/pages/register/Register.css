@@ -1,0 +1,97 @@
+.auth-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: calc(100vh - 80px); /* Header balandligini hisobga olgan holda */
+  background-color: #f4f7f9;
+  padding: 20px;
+}
+
+.auth-form {
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+  width: 100%;
+  max-width: 400px;
+}
+
+.auth-form h2 {
+  margin-bottom: 25px;
+  font-size: var(--font-size-20);
+  color: #333;
+  text-align: center;
+  font-weight: var(--font-weight-700);
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-10);
+  margin-bottom: 20px;
+}
+
+.input-group input, 
+.input-group select {
+  padding: 12px 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: var(--font-size-14);
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+.input-group input:focus, 
+.input-group select:focus {
+  border-color: var(--primary-color);
+}
+
+.input-group label {
+  font-size: var(--font-size-12);
+  color: #666;
+  margin-bottom: -10px;
+  margin-left: 5px;
+}
+
+.auth-form button {
+  width: 100%;
+  padding: 13px;
+  background-color: var(--primary-color);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: var(--font-size-16);
+  font-weight: var(--font-weight-600);
+  cursor: pointer;
+  transition: background 0.3s, transform 0.1s;
+}
+
+.auth-form button:hover {
+  background-color: var(--primary-hover-color);
+}
+
+.auth-form button:active {
+  transform: scale(0.98);
+}
+
+.auth-form button:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+.auth-form p {
+  text-align: center;
+  margin-top: 20px;
+  font-size: var(--font-size-14);
+  color: #666;
+}
+
+.auth-form p a {
+  color: var(--primary-color);
+  text-decoration: none;
+  font-weight: var(--font-weight-600);
+}
+
+.auth-form p a:hover {
+  text-decoration: underline;
+}

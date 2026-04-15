@@ -1,0 +1,85 @@
+.lgn-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 80vh;
+  background-color: #f0f2f5; /* Login foni boshqacha */
+}
+
+.lgn-card {
+  background: #ffffff;
+  padding: 35px;
+  border-radius: 20px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 360px;
+}
+
+.lgn-title {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: var(--font-size-20);
+  color: #1a1a1a;
+}
+
+.lgn-field-container {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-10);
+}
+
+.lgn-input {
+  width: 100%;
+  padding: 12px 15px;
+  border: 2px solid #eee;
+  border-radius: 12px;
+  font-size: var(--font-size-14);
+  transition: 0.3s;
+}
+
+.lgn-input:focus {
+  border-color: var(--primary-color);
+  outline: none;
+}
+
+.lgn-pass-row {
+  position: relative;
+}
+
+.lgn-eye {
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  color: #777;
+}
+
+.lgn-submit-btn {
+  width: 100%;
+  margin-top: 20px;
+  padding: 14px;
+  background: var(--primary-color);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-weight: var(--font-weight-600);
+  cursor: pointer;
+}
+
+.lgn-submit-btn:hover {
+  background: var(--primary-hover-color);
+}
+
+.lgn-footer-text {
+  text-align: center;
+  margin-top: 20px;
+  font-size: var(--font-size-14);
+  color: #666;
+}
+
+.lgn-link {
+  color: var(--primary-color);
+  text-decoration: none;
+  font-weight: var(--font-weight-600);
+}
