@@ -1,0 +1,210 @@
+.client-dashboard {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    animation: fadeIn 0.5s ease;
+}
+
+.welcome-box {
+    background: linear-gradient(135deg, var(--primary-color));
+    padding: 30px;
+    border-radius: 24px;
+    color: white;
+    margin-bottom: 30px;
+    box-shadow: 0 10px 25px rgba(79, 70, 229, 0.2);
+}
+
+.welcome-box h4 {
+    font-size: var(--font-size-30);
+    margin: 0;
+    font-weight: var(--font-weight-700);
+}
+
+.welcome-box span {
+    color: white;
+}
+
+.welcome-box p {
+    opacity: 0.9;
+    margin: 10px 0 20px 0;
+}
+
+.add-job-btn {
+    background: white;
+    color: #1e293b;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 14px;
+    font-weight: var(--font-weight-700);
+    display: flex;
+    align-items: center;
+    gap: var(--gap-10);
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.add-job-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.my-orders-section {
+    background: white;
+    padding: 20px;
+    border-radius: 24px;
+    border: 1px solid #f1f5f9;
+}
+
+.section-title {
+    display: flex;
+    align-items: center;
+    gap: var(--gap-10);
+    color: #1e293b;
+    margin-bottom: 20px;
+}
+
+.order-card-demo {
+    background: #f8fafc;
+    padding: 20px;
+    border-radius: 20px;
+    border: 1px solid #e2e8f0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.order-info-text strong {
+    display: block;
+    font-size: var(--font-size-18);
+    color: #1e293b;
+}
+
+.order-info-text p {
+    color: #64748b;
+    font-size: var(--font-size-14);
+    margin: 4px 0 0 0;
+}
+
+.finish-btn-action {
+    background: #10b981;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 12px;
+    font-weight: var(--font-weight-600);
+    display: flex;
+    align-items: center;
+    gap: var(--gap-10);
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.finish-btn-action:hover {
+    background: #059669;
+    transform: translateY(-2px);
+}
+
+.orders-empty-state {
+    text-align: center;
+    padding: 20px;
+    color: #94a3b8;
+    font-size: var(--font-size-18);
+}
+
+.order-card-real {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    padding: 18px;
+    border-radius: 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+    transition: 0.3s;
+}
+
+.order-card-real:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.status-badge {
+    font-size: var(--font-size-14);
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-weight: var(--font-weight-600);
+    text-transform: uppercase;
+    margin-top: 5px;
+    display: inline-block;
+}
+
+.status-badge.in_progress {
+    background: #e0f2fe;
+    color: var(--primary-color);
+}
+
+.status-badge.completed {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.loading-text {
+    text-align: center;
+    color: #64748b;
+    padding: 20px;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.delete-job-btn-icon {
+    background: #fee2e2;
+    color: #ef4444;
+    border: none;
+    width: 35px;
+    height: 35px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.delete-job-btn-icon:hover {
+    background: #ef4444;
+    color: white;
+    transform: rotate(10deg);
+}
+
+.status-badge {
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: var(--font-size-14);
+    font-weight: var(--font-weight-600);
+    text-transform: uppercase;
+}
+
+.status-badge.pending {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.status-badge.in_progress {
+    background: #dbeafe;
+    color: var(--primary-color);
+}
+
+.status-badge.completed {
+    background: #d1fae5;
+    color: #065f46;
+}

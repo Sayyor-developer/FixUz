@@ -1,0 +1,71 @@
+.pst-wrapper {
+  display: flex;
+  justify-content: center;
+  padding: 40px 20px;
+  background-color: #f4f7f6;
+  min-height: 90vh;
+}
+
+.pst-card {
+  background: white;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+  width: 100%;
+  max-width: 600px;
+}
+
+.pst-title {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #333;
+  font-size: var(--font-size-24);
+}
+
+.pst-form-grid {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-20);
+}
+
+.pst-input, .pst-select, .pst-textarea {
+  padding: 12px 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: var(--font-size-16);
+  width: 100%;
+  outline: none;
+}
+
+.pst-textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.pst-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--gap-10);
+}
+
+.pst-btn {
+  width: 100%;
+  margin-top: 25px;
+  padding: 15px;
+  background: #27ae60; /* Yashilroq - "ish berish" ranggi */
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: var(--font-size-16);
+  font-weight: var(--font-weight-700);
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.pst-btn:hover {
+  background: #219150;
+}
+
+.pst-btn:disabled {
+  background: #ccc;
+}

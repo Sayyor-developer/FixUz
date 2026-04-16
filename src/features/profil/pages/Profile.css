@@ -1,0 +1,392 @@
+/* Sahifa foni */
+.profile-page-wrapper {
+    background: linear-gradient(135deg, #f6f8fb 0%, #e9effd 100%);
+    min-height: 92vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 50px 20px;
+}
+
+/* Asosiy Karta */
+.profile-main-card {
+    background: #ffffff;
+    width: 100%;
+    max-width: 550px;
+    border-radius: 35px;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.8);
+}
+
+/* Header qismi */
+.profile-header {
+    background: var(--primary-color);
+    padding: 60px 20px 40px;
+    text-align: center;
+    color: white;
+    position: relative;
+}
+
+/* Avatar Dizayni */
+.avatar-container {
+    position: relative;
+    width: 130px;
+    height: 130px;
+    margin: 0 auto 20px;
+}
+
+.user-avatar-img,
+.avatar-placeholder-big {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+}
+
+.avatar-placeholder-big {
+    background: rgba(255, 255, 255, 0.2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: var(--font-size-30);
+    font-weight: var(--font-weight-600);
+    backdrop-filter: blur(8px);
+}
+
+.upload-icon-btn {
+    position: absolute;
+    bottom: 5px;
+    right: 5px;
+    background: #ffffff;
+    color: var(--primary-color);
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+}
+
+.upload-icon-btn:hover {
+    transform: scale(1.1) rotate(15deg);
+}
+
+/* Ism va Rol */
+.user-meta h2 {
+    font-size: var(--font-size-30);
+    font-weight: var(--font-weight-600);
+    margin: 0;
+    letter-spacing: -0.5px;
+}
+
+.edit-name-icon {
+    font-size: var(--font-size-25);
+    margin-left: 10px;
+    opacity: 0.6;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.edit-name-icon:hover {
+    opacity: 1;
+}
+
+.role-badge-new {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 6px 18px;
+    border-radius: 50px;
+    font-size: var(--font-size-14);
+    font-weight: var(--font-weight-600);
+    background: rgba(255, 255, 255, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    backdrop-filter: blur(4px);
+}
+
+/* --- PREMIUM LOADER --- */
+.profile-loader-wrapper {
+    height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    color: var(--primary-color);
+}
+
+.custom-loader {
+    width: 50px;
+    height: 50px;
+    border: 5px solid #f3f3f3;
+    border-top: 5px solid var(--primary-color);
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+/* Dashboard qismi */
+.dashboard-body {
+    padding: 35px;
+    background: #ffffff;
+}
+
+/* Profil Shapkasi */
+.profile-header-new {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background: #fff;
+    border-bottom: 1px solid #f0f0f0;
+    border-radius: 15px 15px 0 0;
+}
+
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: var(--gap-10);
+}
+
+/* Bildirishnoma Badge dizayni */
+.header-notifications {
+    position: relative;
+    cursor: pointer;
+}
+
+.bell-wrapper {
+    position: relative;
+    padding: 10px;
+    background: #f8f9fa;
+    border-radius: 50%;
+    transition: 0.3s;
+}
+
+.bell-icon {
+    font-size: var(--font-size-20);
+    color: #555;
+}
+
+.notification-badge {
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    background: #ff4d4f;
+    color: white;
+    font-size: var(--font-size-12);
+    font-weight: var(--font-weight-600);
+    padding: 2px 6px;
+    border-radius: 10px;
+    border: 2px solid white;
+    min-width: 18px;
+    text-align: center;
+}
+
+/* Bildirishnomalar Ro'yxati */
+.notifications-section {
+    padding: 20px;
+    background: #fafafa;
+}
+
+.section-title {
+    font-size: var(--font-size-16);
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.notif-scroll-area {
+    max-height: 250px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: var(--gap-10);
+}
+
+.notif-card-modern {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--gap-10);
+    padding: 12px 15px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.03);
+    border-left: 4px solid var(--primary-color);
+    /* Chiroyli ko'k chiziq */
+}
+
+.notif-icon-box {
+    background: #e6f7ff;
+    color: var(--primary-color);
+    padding: 8px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.notif-content p {
+    margin: 0;
+    font-size: var(--font-size-14);
+    color: #444;
+    line-height: 1.4;
+}
+
+.notif-time {
+    font-size: var(--font-size-12);
+    color: #999;
+    margin-top: 5px;
+    display: block;
+}
+
+/* Scrollbar dizayni */
+.notif-scroll-area::-webkit-scrollbar {
+    width: 5px;
+}
+
+.notif-scroll-area::-webkit-scrollbar-thumb {
+    background: #ddd;
+    border-radius: 10px;
+}
+/* Bildirishnomalar konteyneri */
+.notif-wrapper {
+  background: #f8faff;
+  border-radius: 16px;
+  padding: 20px;
+  margin-bottom: 25px;
+  border: 1px solid #e0e7ff;
+}
+
+.notif-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.notif-header h3 {
+  margin: 0;
+  font-size: var(--font-size-18);
+  color: #1e293b;
+  display: flex;
+  align-items: center;
+  gap: var(--gap-10);
+}
+
+.bell-icon {
+  color: var(--primary-color);
+  animation: ring 2s ease infinite;
+}
+
+.notif-count {
+  background: var(--primary-color);
+  color: white;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: var(--font-size-12);
+  font-weight: 600;
+}
+
+.notif-list {
+  max-height: 350px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding-right: 5px;
+}
+
+/* Har bir xabarning kartasi */
+.notif-card {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 15px;
+  background: white;
+  border-radius: 12px;
+  position: relative;
+  transition: all 0.2s ease;
+  border: 1px solid #f1f5f9;
+}
+
+.notif-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.notif-card.unread {
+  border-left: 4px solid #4f46e5;
+  background: #fefeff;
+}
+
+.notif-icon-circle {
+  background: #eef2ff;
+  color: #4f46e5;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.notif-content {
+  flex: 1;
+}
+
+.notif-msg {
+  font-size: 14px;
+  color: #334155;
+  margin: 0 0 4px 0;
+  font-weight: 500;
+}
+
+.notif-date {
+  font-size: 11px;
+  color: #94a3b8;
+}
+
+/* O'qilmagan bo'lsa qizil nuqta */
+.unread-dot {
+  width: 8px;
+  height: 8px;
+  background: #ef4444;
+  border-radius: 50%;
+}
+
+/* Spinner animatsiyasi */
+.spinner-mini {
+  width: 16px;
+  height: 16px;
+  border: 2px solid #ffffff;
+  border-top: 2px solid transparent;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes ring {
+  0% { transform: rotate(0); }
+  10% { transform: rotate(15deg); }
+  20% { transform: rotate(-15deg); }
+  30% { transform: rotate(10deg); }
+  40% { transform: rotate(-10deg); }
+  50% { transform: rotate(0); }
+}
